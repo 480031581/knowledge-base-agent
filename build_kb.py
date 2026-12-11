@@ -29,7 +29,7 @@ import os
 # HF_HOME        : 模型缓存目录（bge-m3 那 4GB 文件在这里，已从 C 盘挪到项目文件夹）
 # HF_ENDPOINT    : 国内镜像站，绕过 huggingface.co 被墙的问题
 # ---------------------------------------------------------------------------
-os.environ.setdefault("HF_HOME", r"E:\48003\Desktop\新建文件夹\hf_cache")
+os.environ.setdefault("HF_HOME", os.path.join(os.path.dirname(os.path.abspath(__file__)), "hf_cache"))
 os.environ.setdefault("HF_ENDPOINT", "https://hf-mirror.com")
 
 import json
@@ -43,7 +43,7 @@ import chromadb  # 向量数据库
 
 # ========== 参数区（做对比实验时只需要改这里） ==========
 PDF_PATH = "数据库系统概论_第5版_完整版（王珊，萨师煊）+PDF电子书下载+带书签目录m_.pdf"  # 讲义文件名
-CHUNK_SIZE = 15 00               # 每个片段的目标长度（上限，不是尺子）
+CHUNK_SIZE = 500                # 每个片段的目标长度（上限，不是尺子）
                                 # 太大→检索不精准；太小→语义不完整。实验时改成 200/1000/1500 对比
 CHUNK_OVERLAP = 50              # 相邻片段重叠的字数，防止关键句被切在边界上、两边都不完整
 OCR_JSON = "pages_ocr.json"     # OCR 结果缓存文件：OCR 只做一次的保障
