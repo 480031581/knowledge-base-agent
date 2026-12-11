@@ -49,7 +49,7 @@ pip install -r requirements.txt
 
 ### 2. 下载模型
 
-Embedding（`BAAI/bge-m3`）与精排（`BAAI/bge-reranker-v2-m3`）模型首次运行会自动下载（约 4GB，缓存在 `hf_cache/`）。国内网络已默认配置镜像 `hf-mirror.com`。
+Embedding（`BAAI/bge-m3`）与精排（`BAAI/bge-reranker-v2-m3`）模型在首次运行 `build_kb.py` 时会自动下载（约 4GB，缓存在 `hf_cache/`）。国内网络已默认配置镜像 `hf-mirror.com`。请先完成建库再启动问答程序（问答程序为离线加载模式，需模型已就位）。
 
 ### 3. 配置 API Key
 
