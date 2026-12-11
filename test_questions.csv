@@ -1,0 +1,16 @@
+question,golden_page,type
+什么是关系模型？,38,positive
+关系模型的完整性规则有哪些？,31,positive
+什么是第三范式（3NF）？,197,positive
+数据库设计分哪几个阶段？,221,positive
+什么是事务？事务的ACID特性是什么？,305,positive
+E-R图的作用是什么？,231,positive
+什么是候选码和主码？,52,positive
+简述关系代数中的选择、投影、连接运算。,63,positive
+什么是视图？视图有什么优点？,132,positive
+数据库系统由哪几部分组成？,18,positive
+什么是死锁？如何预防？,325,positive
+SQL中GROUP BY的作用是什么？,109,positive
+食堂几点开门？,,negative
+如何用Python爬取网页数据？,,negative
+深度学习中的注意力机制是什么？,,negative

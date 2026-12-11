@@ -1,0 +1,41 @@
+# 敏感信息（API Key 等，绝不上传）
+.env
+.env.*
+!.env.example
+
+# 模型缓存与依赖（体积巨大，可重新下载）
+hf_cache/
+node_modules/
+
+# 向量库（可由 build_kb.py 重建）
+chroma_db_*/
+
+# Python / IDE 缓存
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+
+# 大体积教材 PDF（67MB，超 GitHub 限制且有版权风险）
+数据库系统概论*.pdf
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 过程材料与其他课程实验（保留在本地，不上传）
+assignment.png
+topic-reference.png
+exp1_*
+exp2_*
+实验1.pdf
+实验2_*.pdf
+make_review_doc.js
+make_ppt_montage.py
+卡住恢复指南.md
+智能体问题.docx
+测试用例.txt
+项目复习讲义.docx
+实验报告模板.md
+课程教材智能问答开题PPT*
